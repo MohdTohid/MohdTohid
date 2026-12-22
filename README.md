@@ -1,19 +1,6 @@
-<h1 align="center">Hi, I'm Tohid Sayed</h1>
-<p align="center">
-  Final-year B.Tech CSE student at Bennett University<br>
-  Full-stack development and applied AI
-</p>
-<p align="center">
-  <a href="https://linkedin.com/in/tohidsayed"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://leetcode.com/mohdtohid"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"></a>
-  <a href="https://github.com/MohdTohid?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/My%20repositories-24292F?style=flat-square&logo=github&logoColor=white"></a>
-</p>
+[![Tohid Sayed | Full-stack development and applied AI](./terminal.svg)](https://tohid-sayed.vercel.app/)
 
-## About me
-
-I'm a computer science student who enjoys building things that are useful in everyday life. Lately, I've been working on web applications and exploring how AI can help solve real problems.
-
-I'm interested in full-stack development, AI applications and product development. I'm open to connecting with people working in these areas and exploring early-career opportunities.
+**[Portfolio](https://tohid-sayed.vercel.app/)** · [LinkedIn](https://linkedin.com/in/tohidsayed) · [LeetCode](https://leetcode.com/mohdtohid) · [Email](mailto:mohammedtohid6@gmail.com)
 
 ## Projects I've worked on
 
