@@ -1,4 +1,4 @@
-[![Tohid Sayed | Full-stack development and applied AI](./terminal.svg?v=ts1)](https://tohid-sayed.vercel.app/)
+[![Tohid Sayed | Full-stack development and applied AI](https://raw.githubusercontent.com/MohdTohid/MohdTohid/45fb16ac93b6b62c4d82606cf1464ac1fb5961cd/terminal.svg)](https://tohid-sayed.vercel.app/)
 
 **[Portfolio](https://tohid-sayed.vercel.app/)** · [LinkedIn](https://linkedin.com/in/tohidsayed) · [LeetCode](https://leetcode.com/mohdtohid) · [Email](mailto:mohammedtohid6@gmail.com)
 
