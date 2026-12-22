@@ -69,3 +69,7 @@ A machine learning project I completed individually. I used data preprocessing, 
 ## Let's connect
 
 If you'd like to discuss a project, share feedback or talk about an opportunity, feel free to reach out on [LinkedIn](https://linkedin.com/in/tohidsayed).
+
+<p><a href="https://www.instagram.com/tohid.jr" title="Instagram" aria-label="Instagram"><img width="24" height="24" alt="Instagram" src="https://cdn.simpleicons.org/instagram/E4405F"></a> &nbsp; <a href="https://wa.me/919269781786" title="WhatsApp" aria-label="WhatsApp"><img width="24" height="24" alt="WhatsApp" src="https://cdn.simpleicons.org/whatsapp/18A958"></a> &nbsp; <a href="https://www.snapchat.com/add/thetohid" title="Snapchat" aria-label="Snapchat"><img width="24" height="24" alt="Snapchat" src="https://cdn.simpleicons.org/snapchat/FFFC00"></a> &nbsp; <a href="mailto:mohammedtohid6@gmail.com" title="Gmail" aria-label="Gmail"><img width="24" height="24" alt="Gmail" src="https://cdn.simpleicons.org/gmail/EA4335"></a></p>
+
+[mohammedtohid6@gmail.com](mailto:mohammedtohid6@gmail.com)
